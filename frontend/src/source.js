@@ -5,7 +5,7 @@ import StudentDashboard from "./components/StudentDashboard.js";
 
 const { createApp } = Vue;
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = window.PPA_CONFIG?.apiBase || "http://127.0.0.1:5000";
 
 async function api(path, options = {}) {
   const response = await fetch(`${API_BASE}${path}`, {
