@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ppa-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    autoDeploy: true
+    envVars:
+      - key: FLASK_DEBUG
+        value: "0"
